@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maruti Suzuki Car Advertisement</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  .ad-container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 700px;
+    width: 90%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+  }
+  .image-section {
+    flex: 1;
+    background: url('https://www.marutisuzuki.com/-/media/Project/MarutiSuzuki/Home/Carousel/Swift-Top-Image.jpg') no-repeat center center;
+    background-size: cover;
+  }
+  .content-section {
+    flex: 1;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .content-section h1 {
+    color: #0071bc; /* Maruti Suzuki blue */
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+  }
+  .content-section p {
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+  }
+  .btn {
+    background-color: #0071bc;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    width: fit-content;
+    transition: background-color 0.3s ease;
+  }
+  .btn:hover {
+    background-color: #005f8d;
+  }
+  @media (max-width: 768px) {
+    .ad-container {
+      flex-direction: column;
+      max-width: 400px;
+    }
+    .image-section {
+      height: 250px;
+    }
+  }
+</style>
+</head> 
+<body>
+  <div class="ad-container">
+    <div class="image-section"></div>
+    <div class="content-section">
+      <h1>Drive the Future with Maruti Suzuki</h1>
+      <p>Experience unmatched performance, style, and safety with the all-new Maruti Suzuki Swift. Your perfect ride for city and beyond.</p>
+      <a href="https://www.marutisuzuki.com" target="_blank" class="btn">Explore Now</a>
+    </div>
+  </div>
+</body>
+</html>

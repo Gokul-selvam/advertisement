@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maruti Suzuki Advertisement</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Maruti Suzuki</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#models">Models</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <img src="maruti-logo.jpg" alt="Maruti Suzuki Logo" />
+    <p>Maruti Suzuki India Limited, founded in 1981, is the largest car manufacturer in India...</p>
+  </section>
+
+  <section id="models">
+    <h2>Current Models</h2>
+    <div class="model">
+      <img src="swift.jpg" alt="Maruti Swift" />
+      <h3>Maruti Swift</h3>
+      <p>Engine: 1.2L, Power: 89 hp, Price: ₹5.99 Lakh*</p>
+    </div>
+    <!-- Add more models similarly -->
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Maruti Suzuki India Ltd. All rights reserved.</p>
+  </footer>
+</body>
+</html>
